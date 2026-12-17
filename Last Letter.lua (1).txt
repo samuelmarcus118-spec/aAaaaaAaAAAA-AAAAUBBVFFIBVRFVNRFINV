@@ -296,7 +296,7 @@ nore = 15, obia = 14, olet = 15, ones = 14, orse = 15, oshi = 15,
 oura = 15, outh = 15, ower = 15, phae = 15, pter = 15, rons = 14,
 rova = 15, sawt = 14, shas = 15, siga = 15, sins = 14, skan = 15,
 sons = 14, sque = 15, stis = 15, stry = 15, thit = 14, tral = 15,
-unae = 1, urae = 1, ving = 1, xing = 1, zing = 1, zoos = 15
+unae = 15, urae = 15, ving = 15, xing = 14, zing = 14, zoos = 14
 }
 
 local function GetKillerScore(word)
