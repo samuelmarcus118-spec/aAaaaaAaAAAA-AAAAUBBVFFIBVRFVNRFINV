@@ -30,7 +30,7 @@ local THEME = {
     Accent = Color3.fromRGB(114, 100, 255),
     Text = Color3.fromRGB(240, 240, 240),
     SubText = Color3.fromRGB(150, 150, 160),
-    Success = Color3.fr omRGB(100, 255, 140),
+    Success = Color3.fromRGB(100, 255, 140),
     Warning = Color3.fromRGB(255, 200, 80),
     Slider = Color3.fromRGB(60, 60, 70)
 }
