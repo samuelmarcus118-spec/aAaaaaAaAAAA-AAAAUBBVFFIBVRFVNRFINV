@@ -2299,11 +2299,11 @@ UpdateList = function(detectedText, requiredLetter)
                         checkWord(w)
                         
                         count = count + 1
-                        if count >= 3000 then break end
+                        if count >= 500000 then break end
                     end
                 end
             else
-                local searchLimit = (sortMode == "Random") and 1000 or limit
+                local searchLimit = (sortMode == "Random") and 500000 or limit
                 for _, w in ipairs(bucket) do
                     checkWord(w)
                     if #exacts >= searchLimit then break end
