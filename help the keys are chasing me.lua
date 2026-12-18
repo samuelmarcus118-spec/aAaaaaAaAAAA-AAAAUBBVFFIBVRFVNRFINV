@@ -150,7 +150,7 @@ logConn = LogService.MessageOut:Connect(function(message, type)
     end
 end)
 
-local url = "https://raw.githubusercontent.com/skrylor/english-words/refs/heads/main/merged_english.txt"
+local url = "https://raw.githubusercontent.com/samuelmarcus118-spec/aAaaaaAaAAAA-AAAAUBBVFFIBVRFVNRFINV/refs/heads/main/bananas.txt"
 local fileName = "ultimate_words_v4.txt"
 
 -- Temporary Loading UI
