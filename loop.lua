@@ -1633,7 +1633,7 @@ do
     BlacklistBtn.TextColor3 = Color3.fromRGB(255, 100, 100)
     BlacklistBtn.BackgroundColor3 = THEME.Background
     BlacklistBtn.Size = UDim2.new(0, 130, 0, 24)
-    BlacklistBtn.Position = UDim2.new(0, 150, 0, 145)
+    BlacklistBtn.Position = UDim2.new(0, 150, 0, 205)
     Instance.new("UICorner", BlacklistBtn).CornerRadius = UDim.new(0, 4)
 
     BlacklistBtn.MouseButton1Click:Connect(function()
