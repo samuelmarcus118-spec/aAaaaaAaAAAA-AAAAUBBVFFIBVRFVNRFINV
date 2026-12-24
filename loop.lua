@@ -432,37 +432,60 @@ function shuffleTable(t)
 end
 
 HardLetterScores = {
-x = 10, z = 9, q = 9,
-ao = 20, bd = 21, bf = 22, bh = 19, bk = 22, cw = 25, dc = 19, dm = 17,
-dv = 20, dz = 20, ez = 20, fc = 19, fd = 20, fw = 20, gc = 19, hd = 19,
-hl = 19, hm = 17, ii = 17, iy = 20, jy = 18, kt = 20, lh = 20, lw = 19,
-mb = 17, md = 18, mg = 20, mh = 18, mv = 20, mz = 25, nj = 19, nk = 18,
-nr = 18, nz = 20, oj = 21, pf = 21, pk = 21, qi = 19, sf = 21, sg = 21,
-sv = 21, sz = 21, tf = 21, tx = 21, ui = 21, uy = 21, uz = 21, vy = 21,
-wt = 19, xa = 19, xo = 19, yg = 19, yp = 19, zh = 19, zu = 17, zy = 17,
-
-abc = 15, adz = 16, aly = 16, anz = 16, asm = 16, aux = 16, azy = 16,
-bae = 15, cae = 15, chh = 16, chk = 16, dae = 15, dii = 15, doa = 15,
-eep = 15, egu = 16, ekt = 16, elp = 16, ema = 16, ers = 15, ety = 16,
-eze = 16, fae = 15, gly = 16, hae = 15, ily = 15, ipa = 16, jja = 16,
-kae = 15, kte = 16, kwa = 16, lae = 15, mba = 16, mbu = 16, mho = 16,
-nae = 15, nah = 15, nda = 16, nde = 16, ndo = 16, ndu = 16, nga = 16,
-nge = 16, ngi = 16, ngo = 16, ngu = 16, nza = 16, osi = 16, pex = 16,
-poy = 16, pse = 15, pso = 16, qis = 16, rae = 16, sae = 15, sht = 16,
-smy = 16, tso = 16, tze = 16, tzi = 16, ugg = 16, uma = 16, ums = 15,
-xal = 15, zee = 15,
-
-abon = 15, aged = 14, akti = 15, alic = 15, alog = 15, anam = 15,
-ancy = 15, anid = 15, aphy = 15, aque = 15, asan = 15, asht = 15,
-asin = 15, cats = 14, chre = 15, cups = 14, dize = 15, elae = 15,
-eled = 15, ence = 14, epia = 15, fusa = 15, gero = 15, gyms = 14,
-hoch = 15, hina = 15, hino = 15, inal = 15, iner = 15, jara = 15,
-juba = 15, leto = 15, molo = 15, ngan = 15, nier = 15, ning = 15,
-nore = 15, obia = 14, olet = 15, ones = 14, orse = 15, oshi = 15,
-oura = 15, outh = 15, ower = 15, phae = 15, pter = 15, rons = 14,
-rova = 15, sawt = 14, shas = 15, siga = 15, sins = 14, skan = 15,
-sons = 14, sque = 15, stis = 15, stry = 15, thit = 14, tral = 15,
-unae = 15, urae = 15, ving = 15, xing = 14, zing = 14, zoos = 15
+zy = 4, zul = 3, zu = 4, zoos = 2, zir = 3, zing = 2, zie = 3, zia = 3, zhi = 3, zh = 4
+zena = 2, zee = 3, zech = 2, zal = 3, zaba = 2, yun = 3, yp = 4, yoku = 2, yg = 4, ycle = 2
+yau = 3, xo = 4, xing = 2, xiao = 2, xal = 3, xa = 4, wt = 4, whom = 2, whai = 2, waru = 2
+wans = 2, vya = 3, vy = 4, viro = 2, ving = 2, vere = 2, vedi = 2, vasi = 2, vana = 2, vago = 2
+uz = 4, uy = 4, uss = 3, urid = 2, urce = 2, urat = 2, urar = 2, urae = 2, upto = 2, unun = 2
+unsy = 2, unsh = 2, ungu = 2, unga = 2, uner = 2, unae = 2, ums = 3, uma = 3, ui = 4, ugg = 3
+tzi = 3, tze = 3, tylo = 2, txa = 3, tx = 4, tupi = 2, tupe = 2, tso = 3, tral = 2, toyl = 2
+tj = 4, tica = 2, thol = 2, thit = 2, tf = 4, tero = 2, taz = 3, tark = 2, taq = 3, tagi = 2
+taca = 2, sz = 4, sv = 4, surs = 2, suri = 2, suo = 3, sulc = 2, stry = 2, stis = 2, sque = 2
+sons = 2, sono = 2, smy = 3, skia = 2, skan = 2, sito = 2, sins = 2, siga = 2, sht = 3, shm = 3
+shek = 2, shei = 2, shas = 2, sg = 4, sf = 4, sest = 2, sd = 4, scla = 2, sawt = 2, sats = 2
+sana = 2, sams = 2, sae = 3, sada = 2, runa = 2, rugo = 2, rowl = 2, rova = 2, rons = 2, rito = 2
+riks = 2, rij = 3, rifa = 2, ribs = 2, rha = 3, revu = 2, revo = 2, reng = 2, reja = 2, reic = 2
+ramo = 2, rae = 3, quen = 2, qis = 3, qi = 4, puta = 2, purt = 2, pult = 2, pter = 2, pso = 3
+pse = 3, proh = 2, poy = 3, pode = 2, poda = 2, pk = 4, pira = 2, piel = 2, phea = 2, phal = 2
+phae = 2, pf = 4, pey = 3, pex = 3, petu = 2, perb = 2, pera = 2, peno = 2, papo = 2, oxys = 2
+oxyl = 2, oxa = 3, ower = 2, outo = 2, outh = 2, oura = 2, oula = 2, oua = 3, osi = 3, oshi = 2
+osa = 3, orse = 2, orot = 2, orda = 2, oph = 3, ones = 2, ondo = 2, onco = 2, olt = 3, olet = 2
+ojo = 3, oeno = 2, obia = 2, nza = 3, nz = 4, nyl = 3, nr = 4, nore = 2, nony = 2, nont = 2
+nk = 4, nja = 3, nj = 4, nio = 3, ning = 2, nier = 2, nh = 4, ngu = 3, ngo = 3, ngi = 3
+nge = 3, ngar = 2, ngan = 2, nga = 3, neph = 2, neol = 2, neh = 3, nect = 2, ndu = 3, ndo = 3
+nde = 3, nda = 3, naso = 2, nant = 2, nakh = 2, nah = 3, nae = 3, mz = 4, myl = 3, mv = 4
+muru = 2, mund = 2, molo = 2, mni = 3, mij = 3, mido = 2, mho = 3, mh = 4, mg = 4, mf = 4
+mers = 2, meis = 2, mbu = 3, mba = 3, mb = 4, mata = 2, maku = 2, lw = 4, lup = 3, loba = 2
+lito = 2, lh = 4, leto = 2, layl = 2, lara = 2, lala = 2, laf = 3, lae = 3, laco = 2, kwa = 3
+kup = 3, kte = 3, kt = 4, krum = 2, kro = 3, krit = 2, kous = 2, koum = 2, kopa = 2, koni = 2
+koe = 3, koch = 2, kla = 3, kile = 2, kids = 2, khu = 3, kau = 3, kash = 2, kape = 2, kank = 2
+kako = 2, kaff = 2, kae = 3, kada = 2, kach = 2, jy = 4, juba = 2, jja = 3, jeri = 2, jat = 3
+jara = 2, iza = 3, iy = 4, ixi = 3, isp = 3, irro = 2, iren = 2, inot = 2, inop = 2, inna = 2
+iner = 2, inel = 2, inam = 2, inal = 2, imbo = 2, imbi = 2, ily = 3, illt = 2, ilic = 2, ijar = 2
+ija = 3, ii = 4, iga = 3, iffi = 2, ica = 3, huan = 2, hua = 3, hoch = 2, hm = 4, hl = 4
+hio = 3, hino = 2, hina = 2, hexy = 2, heg = 3, heb = 3, hd = 4, hana = 2, hamo = 2, halu = 2
+halk = 2, hage = 2, hae = 3, habb = 2, gyms = 2, guri = 2, gurd = 2, guli = 2, gly = 3, gero = 2
+gelo = 2, gc = 4, garu = 2, gano = 2, gamo = 2, gada = 2, fw = 4, fusa = 2, funa = 2, flib = 2
+fida = 2, fd = 4, fc = 4, faq = 3, fae = 3, ezi = 3, eze = 3, ez = 4, exin = 2, exen = 2
+evel = 2, eute = 2, eust = 2, eura = 2, ety = 3, ett = 3, etra = 2, etio = 2, etha = 2, etan = 2
+esot = 2, esa = 3, erv = 3, ert = 3, ers = 3, erod = 2, ermi = 2, epin = 2, epid = 2, epia = 2
+epan = 2, epal = 2, enz = 3, enu = 3, enst = 2, ensi = 2, enno = 2, enla = 2, enhe = 2, engo = 2
+ench = 2, ence = 2, enal = 2, emme = 2, embi = 2, ema = 3, elp = 3, elog = 2, eled = 2, elae = 2
+ekt = 3, ehr = 3, egu = 3, egoi = 2, effa = 2, efa = 3, eep = 3, eels = 2, edeo = 2, ede = 3
+ecto = 2, ecot = 2, ecla = 2, ecl = 3, ebur = 2, ebri = 2, dz = 4, dv = 4, dulo = 2, dowa = 2
+dons = 2, doa = 3, dm = 4, dize = 2, dito = 2, dii = 3, dico = 2, dica = 2, dham = 2, denn = 2
+dc = 4, dava = 2, dae = 3, cw = 4, cuta = 2, cups = 2, cota = 2, clor = 2, cino = 2, cili = 2
+chul = 2, chre = 2, chk = 3, chh = 3, chae = 2, ceno = 2, cats = 2, caly = 2, cae = 3, bux = 3
+bres = 2, bk = 4, bisi = 2, bils = 2, bila = 2, bida = 2, bicu = 2, bica = 2, biac = 2, bhe = 3
+bha = 3, bh = 4, bf = 4, beva = 2, bers = 2, bero = 2, bele = 2, bek = 3, bedo = 2, bary = 2
+bae = 3, azy = 3, azor = 2, azol = 2, aze = 3, aya = 3, axa = 3, awr = 3, aux = 3, atel = 2
+asyl = 2, asm = 3, asin = 2, asht = 2, asan = 2, arve = 2, arv = 3, arrh = 2, ario = 2, ardo = 2
+arde = 2, aran = 2, aque = 2, apyr = 2, apor = 2, apoc = 2, apic = 2, aphy = 2, apat = 2, apal = 2
+ao = 4, anz = 3, anox = 2, anos = 2, anid = 2, anha = 2, angi = 2, aneu = 2, anel = 2, ancy = 2
+anam = 2, anah = 2, amei = 2, aly = 3, alun = 2, alog = 2, alka = 2, alic = 2, alep = 2, aldo = 2
+alal = 2, akti = 2, ahin = 2, agui = 2, agh = 3, aged = 2, afi = 3, aeol = 2, aene = 2, adz = 3
+adne = 2, adha = 2, ades = 2, adeo = 2, adan = 2, acra = 2, acin = 2, acen = 2, acan = 2, acal = 2
+abon = 2, aboi = 2, abio = 2, abc = 3, abat = 2, aard = 2
 }
 
 function GetKillerScore(word)
